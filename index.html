@@ -8,97 +8,43 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --bg:#f4f6f9;
-  --white:#ffffff;
-  --border:#e2e6ed;
-  --border2:#d0d7e2;
-  --text:#1a2133;
-  --text2:#5a6478;
-  --text3:#9aa3b2;
-  --blue:#1a6ef5;
-  --blue-light:#e8f0fe;
-  --green:#0fa958;
-  --green-light:#e6f7ee;
-  --amber:#e07b00;
-  --amber-light:#fff4e0;
-  --red:#d32f2f;
-  --red-light:#fde8e8;
+  --bg:#f4f6f9;--white:#ffffff;--border:#e2e6ed;--border2:#d0d7e2;
+  --text:#1a2133;--text2:#5a6478;--text3:#9aa3b2;
+  --blue:#1a6ef5;--blue-light:#e8f0fe;
+  --green:#0fa958;--green-light:#e6f7ee;
+  --amber:#e07b00;--amber-light:#fff4e0;
+  --red:#d32f2f;--red-light:#fde8e8;
   --radius:8px;
   --shadow:0 1px 3px rgba(0,0,0,0.08),0 1px 2px rgba(0,0,0,0.04);
   --shadow2:0 4px 16px rgba(0,0,0,0.10);
 }
 body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;font-size:14px;line-height:1.5}
-.screen{display:none;min-height:100vh}
-.screen.active{display:flex}
-
-/* ── LOGIN ── */
+.screen{display:none;min-height:100vh}.screen.active{display:flex}
 #screen-login{align-items:center;justify-content:center;background:var(--bg)}
-.login-card{
-  width:400px;max-width:94vw;
-  background:var(--white);
-  border:1px solid var(--border);
-  border-radius:12px;
-  padding:40px 36px 32px;
-  box-shadow:var(--shadow2);
-}
+.login-card{width:400px;max-width:94vw;background:var(--white);border:1px solid var(--border);border-radius:12px;padding:40px 36px 32px;box-shadow:var(--shadow2)}
 .login-brand{display:flex;align-items:center;gap:10px;margin-bottom:28px}
-.login-brand-dot{
-  width:10px;height:10px;border-radius:50%;
-  background:var(--blue);margin-top:1px;
-}
+.login-brand-dot{width:10px;height:10px;border-radius:50%;background:var(--blue);margin-top:1px}
 .login-brand-name{font-size:17px;font-weight:700;color:var(--text);letter-spacing:-0.3px}
 .login-brand-name span{color:var(--blue)}
 .login-title{font-size:22px;font-weight:700;color:var(--text);margin-bottom:4px}
 .login-sub{font-size:13px;color:var(--text2);margin-bottom:28px}
 .form-group{margin-bottom:16px}
 .form-label{display:block;font-size:12px;font-weight:600;color:var(--text);margin-bottom:6px;text-transform:uppercase;letter-spacing:0.4px}
-.form-input{
-  width:100%;background:var(--white);
-  border:1px solid var(--border2);border-radius:var(--radius);
-  padding:10px 12px;color:var(--text);font-size:14px;
-  font-family:inherit;outline:none;
-  transition:border-color 0.15s,box-shadow 0.15s;
-}
+.form-input{width:100%;background:var(--white);border:1px solid var(--border2);border-radius:var(--radius);padding:10px 12px;color:var(--text);font-size:14px;font-family:inherit;outline:none;transition:border-color 0.15s,box-shadow 0.15s}
 .form-input:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(26,110,245,0.12)}
 .form-input::placeholder{color:var(--text3)}
-.login-btn{
-  width:100%;padding:11px;margin-top:8px;
-  background:var(--blue);border:none;border-radius:var(--radius);
-  color:#fff;font-size:14px;font-weight:600;
-  cursor:pointer;font-family:inherit;
-  transition:background 0.15s;
-}
-.login-btn:hover{background:#155ce0}
-.login-btn:disabled{background:#9ab8f5;cursor:not-allowed}
-.login-error{
-  background:var(--red-light);border:1px solid #f5c6c6;
-  border-radius:var(--radius);padding:10px 12px;
-  color:var(--red);font-size:13px;margin-top:12px;display:none;
-}
+.login-btn{width:100%;padding:11px;margin-top:8px;background:var(--blue);border:none;border-radius:var(--radius);color:#fff;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit;transition:background 0.15s}
+.login-btn:hover{background:#155ce0}.login-btn:disabled{background:#9ab8f5;cursor:not-allowed}
+.login-error{background:var(--red-light);border:1px solid #f5c6c6;border-radius:var(--radius);padding:10px 12px;color:var(--red);font-size:13px;margin-top:12px;display:none}
 .login-footer{margin-top:24px;padding-top:16px;border-top:1px solid var(--border);font-size:12px;color:var(--text3);text-align:center}
-
-/* ── TOPBAR ── */
 #screen-dashboard{flex-direction:column}
-.topbar{
-  height:56px;background:var(--white);
-  border-bottom:1px solid var(--border);
-  display:flex;align-items:center;padding:0 24px;gap:16px;
-  position:sticky;top:0;z-index:100;
-}
+.topbar{height:56px;background:var(--white);border-bottom:1px solid var(--border);display:flex;align-items:center;padding:0 24px;gap:16px;position:sticky;top:0;z-index:100}
 .topbar-brand{display:flex;align-items:center;gap:8px;margin-right:auto}
 .topbar-brand-dot{width:8px;height:8px;border-radius:50%;background:var(--blue)}
 .topbar-brand-name{font-size:15px;font-weight:700;color:var(--text)}
 .topbar-brand-name span{color:var(--blue)}
-.topbar-id{
-  font-size:12px;color:var(--text2);
-  background:var(--bg);border:1px solid var(--border);
-  padding:4px 10px;border-radius:5px;font-weight:500;
-}
-.status-pill{
-  display:flex;align-items:center;gap:6px;
-  background:var(--bg);border:1px solid var(--border);
-  padding:4px 12px;border-radius:20px;font-size:13px;font-weight:500;
-}
+.topbar-id{font-size:12px;color:var(--text2);background:var(--bg);border:1px solid var(--border);padding:4px 10px;border-radius:5px;font-weight:500}
+.status-pill{display:flex;align-items:center;gap:6px;background:var(--bg);border:1px solid var(--border);padding:4px 12px;border-radius:20px;font-size:13px;font-weight:500}
 .status-dot{width:7px;height:7px;border-radius:50%;background:var(--green)}
 .status-dot.off{background:var(--text3)}
 .status-dot.on{background:var(--green);animation:blink-green 1.8s ease-in-out infinite}
@@ -107,169 +53,75 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
 .fb-dot{width:6px;height:6px;border-radius:50%;background:var(--green)}
 .fb-dot.connecting{background:var(--amber);animation:blink-green 1s infinite}
 .fb-dot.error{background:var(--red)}
-.topbar-logout{
-  background:transparent;border:1px solid var(--border2);
-  color:var(--text2);padding:5px 12px;border-radius:var(--radius);
-  cursor:pointer;font-size:13px;font-family:inherit;font-weight:500;
-  transition:border-color 0.15s,color 0.15s;
-}
+.topbar-logout{background:transparent;border:1px solid var(--border2);color:var(--text2);padding:5px 12px;border-radius:var(--radius);cursor:pointer;font-size:13px;font-family:inherit;font-weight:500;transition:border-color 0.15s,color 0.15s}
 .topbar-logout:hover{border-color:var(--red);color:var(--red)}
-
-/* ── ALERTS BANNER ── */
 .alerts-banner{padding:0 24px;display:none}
-.alert-row{
-  display:flex;align-items:flex-start;gap:10px;
-  padding:10px 14px;border-radius:var(--radius);
-  margin-top:10px;font-size:13px;
-  border-left:3px solid transparent;
-}
+.alert-row{display:flex;align-items:flex-start;gap:10px;padding:10px 14px;border-radius:var(--radius);margin-top:10px;font-size:13px;border-left:3px solid transparent}
 .alert-critical{background:var(--red-light);border-left-color:var(--red);color:#a01818}
 .alert-warning{background:var(--amber-light);border-left-color:var(--amber);color:#955200}
 .alert-info{background:var(--blue-light);border-left-color:var(--blue);color:#1040a0}
 .alert-label{font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:0.4px;white-space:nowrap;margin-top:1px}
 .alert-msg{flex:1;line-height:1.5}
 .alert-time{font-size:11px;opacity:0.7;white-space:nowrap;margin-top:2px}
-.alert-dismiss{
-  background:none;border:none;cursor:pointer;
-  font-size:16px;line-height:1;color:inherit;opacity:0.5;padding:0;margin-left:4px;
-}
+.alert-dismiss{background:none;border:none;cursor:pointer;font-size:16px;line-height:1;color:inherit;opacity:0.5;padding:0;margin-left:4px}
 .alert-dismiss:hover{opacity:1}
-
-/* ── CONTENT ── */
 .content{padding:20px 24px;max-width:1400px;margin:0 auto;width:100%;flex:1}
-
-/* ── KPI CARDS ── */
 .kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:20px}
-.kpi{
-  background:var(--white);border:1px solid var(--border);
-  border-radius:var(--radius);padding:16px 18px;
-  border-top:3px solid transparent;
-}
-.kpi.blue{border-top-color:var(--blue)}
-.kpi.green{border-top-color:var(--green)}
-.kpi.amber{border-top-color:var(--amber)}
-.kpi.red{border-top-color:var(--red)}
+.kpi{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:16px 18px;border-top:3px solid transparent}
+.kpi.blue{border-top-color:var(--blue)}.kpi.green{border-top-color:var(--green)}.kpi.amber{border-top-color:var(--amber)}.kpi.red{border-top-color:var(--red)}
 .kpi-label{font-size:11px;font-weight:600;color:var(--text2);text-transform:uppercase;letter-spacing:0.5px;margin-bottom:8px}
 .kpi-value{font-size:26px;font-weight:700;color:var(--text);line-height:1;letter-spacing:-0.5px}
 .kpi-unit{font-size:13px;font-weight:400;color:var(--text2);margin-left:3px}
 .kpi-sub{font-size:12px;color:var(--text3);margin-top:5px}
-
-/* ── GRID ── */
 .main-grid{display:grid;grid-template-columns:1fr 320px;gap:16px;margin-bottom:16px}
 @media(max-width:900px){.main-grid{grid-template-columns:1fr}}
-
-/* ── PANELS ── */
 .panel{background:var(--white);border:1px solid var(--border);border-radius:var(--radius)}
-.panel-head{
-  padding:14px 18px;border-bottom:1px solid var(--border);
-  display:flex;align-items:center;justify-content:space-between;
-}
+.panel-head{padding:14px 18px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between}
 .panel-title{font-size:13px;font-weight:600;color:var(--text)}
 .panel-sub{font-size:12px;color:var(--text3);margin-top:1px}
 .panel-body{padding:18px}
-
-/* ── DATE FILTER ── */
 .date-bar{display:flex;align-items:center;gap:8px}
-.date-bar input{
-  background:var(--white);border:1px solid var(--border2);
-  border-radius:var(--radius);padding:5px 8px;color:var(--text);
-  font-size:12px;font-family:inherit;outline:none;
-  transition:border-color 0.15s;
-}
+.date-bar input{background:var(--white);border:1px solid var(--border2);border-radius:var(--radius);padding:5px 8px;color:var(--text);font-size:12px;font-family:inherit;outline:none;transition:border-color 0.15s}
 .date-bar input:focus{border-color:var(--blue)}
 .date-bar span{font-size:12px;color:var(--text3)}
-.filter-btn{
-  background:var(--blue);border:none;color:#fff;
-  padding:6px 14px;border-radius:var(--radius);
-  font-size:12px;font-weight:600;cursor:pointer;
-  font-family:inherit;transition:background 0.15s;
-}
+.filter-btn{background:var(--blue);border:none;color:#fff;padding:6px 14px;border-radius:var(--radius);font-size:12px;font-weight:600;cursor:pointer;font-family:inherit;transition:background 0.15s}
 .filter-btn:hover{background:#155ce0}
-
-/* ── PERIOD SUMMARY ── */
 .period-row{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}
-.period-stat{
-  background:var(--bg);border:1px solid var(--border);
-  border-radius:var(--radius);padding:12px 14px;text-align:center;
-}
+.period-stat{background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);padding:12px 14px;text-align:center}
 .period-val{font-size:20px;font-weight:700;color:var(--blue);letter-spacing:-0.3px}
 .period-lbl{font-size:11px;color:var(--text3);margin-top:3px;text-transform:uppercase;letter-spacing:0.4px}
-
-/* ── CHARTS ── */
 .chart-wrap{position:relative;width:100%}
-
-/* ── TANK ── */
 .tank-section{padding:18px;display:flex;flex-direction:column;gap:16px}
 .tank-visual-wrap{display:flex;align-items:center;justify-content:center;gap:20px;padding:8px 0}
-.tank-body{
-  width:64px;height:140px;
-  border:2px solid var(--border2);border-radius:6px;
-  background:var(--bg);overflow:hidden;position:relative;
-}
-.tank-liquid{
-  position:absolute;bottom:0;left:0;right:0;
-  background:var(--green);
-  transition:height 0.8s ease;
-}
-.tank-liquid.warn{background:var(--amber)}
-.tank-liquid.crit{background:var(--red)}
+.tank-body{width:64px;height:140px;border:2px solid var(--border2);border-radius:6px;background:var(--bg);overflow:hidden;position:relative}
+.tank-liquid{position:absolute;bottom:0;left:0;right:0;background:var(--green);transition:height 0.8s ease}
+.tank-liquid.warn{background:var(--amber)}.tank-liquid.crit{background:var(--red)}
 .tank-ticks{position:absolute;inset:0;pointer-events:none}
 .tank-tick{position:absolute;left:0;right:0;border-top:1px dashed rgba(0,0,0,0.08)}
 .tank-info{text-align:left}
 .tank-pct{font-size:32px;font-weight:700;color:var(--text);letter-spacing:-1px;line-height:1}
 .tank-liters{font-size:13px;color:var(--text2);margin-top:3px}
 .tank-cap{font-size:12px;color:var(--text3);margin-top:1px}
-
-/* ── SEPARATOR ROWS ── */
 .sep-row{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid var(--border)}
 .sep-row:last-child{border-bottom:none}
 .sep-lbl{font-size:13px;color:var(--text2)}
 .sep-val{font-size:13px;font-weight:600;color:var(--text)}
-
-/* ── ALERT HISTORY TABLE ── */
 .hist-table{width:100%;border-collapse:collapse;font-size:13px}
-.hist-table th{
-  text-align:left;padding:8px 12px;
-  border-bottom:2px solid var(--border);
-  font-size:11px;font-weight:600;text-transform:uppercase;
-  letter-spacing:0.5px;color:var(--text2);
-}
+.hist-table th{text-align:left;padding:8px 12px;border-bottom:2px solid var(--border);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:0.5px;color:var(--text2)}
 .hist-table td{padding:10px 12px;border-bottom:1px solid var(--border);vertical-align:top}
 .hist-table tr:last-child td{border-bottom:none}
 .hist-table tr:hover td{background:var(--bg)}
-.sev-badge{
-  display:inline-block;padding:2px 8px;border-radius:4px;
-  font-size:11px;font-weight:600;white-space:nowrap;
-}
+.sev-badge{display:inline-block;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:600;white-space:nowrap}
 .sev-critical{background:var(--red-light);color:var(--red)}
 .sev-warning{background:var(--amber-light);color:var(--amber)}
 .sev-info{background:var(--blue-light);color:var(--blue)}
 .hist-empty{text-align:center;color:var(--text3);padding:24px 0;font-size:13px}
-.resolved-badge{
-  display:inline-block;padding:2px 7px;border-radius:4px;
-  font-size:11px;font-weight:500;
-  background:#e6f7ee;color:var(--green);
-}
-.active-badge{
-  display:inline-block;padding:2px 7px;border-radius:4px;
-  font-size:11px;font-weight:500;
-  background:var(--red-light);color:var(--red);
-}
-
-/* ── SPINNER ── */
+.resolved-badge{display:inline-block;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:500;background:#e6f7ee;color:var(--green)}
+.active-badge{display:inline-block;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:500;background:var(--red-light);color:var(--red)}
 .spin{width:16px;height:16px;border:2px solid var(--border2);border-top-color:var(--blue);border-radius:50%;animation:spin 0.7s linear infinite;display:inline-block}
 @keyframes spin{to{transform:rotate(360deg)}}
-
-/* ── TICKER ── */
-.ticker-wrap{display:flex;align-items:flex-end;gap:3px;height:36px;padding:4px 0}
 .t-bar{width:5px;background:var(--blue);border-radius:2px 2px 0 0;transition:height 0.2s,background 0.3s;min-height:3px}
-
-/* ── RESPONSIVE ── */
-@media(max-width:600px){
-  .kpi-grid{grid-template-columns:1fr 1fr}
-  .period-row{grid-template-columns:1fr 1fr}
-  .content{padding:14px}
-}
+@media(max-width:600px){.kpi-grid{grid-template-columns:1fr 1fr}.period-row{grid-template-columns:1fr 1fr}.content{padding:14px}}
 </style>
 </head>
 <body>
@@ -292,14 +144,13 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
       <input id="inp-secretkey" class="form-input" type="password" placeholder="Votre clé d'accès">
     </div>
     <button class="login-btn" id="login-btn" onclick="doLogin()">Se connecter</button>
-    <div id="login-error" class="login-error">Identifiant ou clé secrète incorrects. Veuillez vérifier vos informations.</div>
+    <div id="login-error" class="login-error">Identifiant ou clé secrète incorrects.</div>
     <div class="login-footer">Connexion sécurisée — Données synchronisées depuis votre ESP32 via Firebase</div>
   </div>
 </div>
 
 <!-- DASHBOARD -->
 <div id="screen-dashboard" class="screen">
-
   <div class="topbar">
     <div class="topbar-brand">
       <div class="topbar-brand-dot"></div>
@@ -317,12 +168,9 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
     <button class="topbar-logout" onclick="doLogout()">Déconnexion</button>
   </div>
 
-  <!-- ALERT BANNERS -->
   <div class="alerts-banner" id="alerts-banner"></div>
 
   <div class="content">
-
-    <!-- KPI -->
     <div class="kpi-grid">
       <div class="kpi blue">
         <div class="kpi-label">Consommation instantanée</div>
@@ -351,20 +199,14 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
       </div>
     </div>
 
-    <!-- MAIN GRID -->
     <div class="main-grid">
-
-      <!-- LEFT -->
       <div style="display:flex;flex-direction:column;gap:16px">
-
-        <!-- Live flow ticker — masqué visuellement, conservé pour le JS -->
         <div style="display:none">
           <div id="live-spinner" class="spin"></div>
           <div id="live-value">0.00</div>
           <div id="ticker"></div>
         </div>
 
-        <!-- Period analysis -->
         <div class="panel">
           <div class="panel-head">
             <div>
@@ -398,36 +240,31 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
               </div>
             </div>
             <div class="chart-wrap" style="height:220px">
-              <canvas id="chart-period" role="img" aria-label="Gasoil versé vs consommé par jour"></canvas>
+              <canvas id="chart-period"></canvas>
             </div>
           </div>
         </div>
 
-        <!-- 24h chart -->
         <div class="panel">
           <div class="panel-head">
             <div class="panel-title">Historique consommation — 24 heures</div>
           </div>
           <div class="panel-body">
             <div class="chart-wrap" style="height:180px">
-              <canvas id="chart-24h" role="img" aria-label="Consommation des 24 dernières heures"></canvas>
+              <canvas id="chart-24h"></canvas>
             </div>
           </div>
         </div>
-
       </div>
 
-      <!-- RIGHT -->
       <div style="display:flex;flex-direction:column;gap:16px">
-
-        <!-- Tank -->
         <div class="panel">
           <div class="panel-head">
             <div class="panel-title">Niveau du réservoir</div>
           </div>
           <div class="tank-section">
             <div class="tank-visual-wrap">
-              <div class="tank-body" id="tank-body">
+              <div class="tank-body">
                 <div class="tank-liquid" id="tank-liquid" style="height:70%"></div>
                 <div class="tank-ticks">
                   <div class="tank-tick" style="top:20%"></div>
@@ -443,56 +280,27 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
               </div>
             </div>
             <div>
-              <div class="sep-row">
-                <span class="sep-lbl">Autonomie restante</span>
-                <span class="sep-val" id="sep-autonomy">— h</span>
-              </div>
-              <div class="sep-row">
-                <span class="sep-lbl">Ravitaillement conseillé</span>
-                <span class="sep-val" id="sep-refuel" style="font-size:12px">—</span>
-              </div>
-              <div class="sep-row">
-                <span class="sep-lbl">Seuil d'alerte niveau</span>
-                <span class="sep-val" id="sep-threshold">— L</span>
-              </div>
-              <div class="sep-row">
-                <span class="sep-lbl">Conso. moyenne 24h</span>
-                <span class="sep-val" id="sep-avg">— L/h</span>
-              </div>
+              <div class="sep-row"><span class="sep-lbl">Autonomie restante</span><span class="sep-val" id="sep-autonomy">— h</span></div>
+              <div class="sep-row"><span class="sep-lbl">Ravitaillement conseillé</span><span class="sep-val" id="sep-refuel" style="font-size:12px">—</span></div>
+              <div class="sep-row"><span class="sep-lbl">Seuil d'alerte niveau</span><span class="sep-val" id="sep-threshold">— L</span></div>
+              <div class="sep-row"><span class="sep-lbl">Conso. moyenne 24h</span><span class="sep-val" id="sep-avg">— L/h</span></div>
             </div>
           </div>
         </div>
 
-        <!-- Config -->
         <div class="panel">
-          <div class="panel-head">
-            <div class="panel-title">Configuration des seuils d'alerte</div>
-          </div>
+          <div class="panel-head"><div class="panel-title">Configuration des seuils d'alerte</div></div>
           <div class="panel-body">
-            <div class="sep-row">
-              <span class="sep-lbl">Capacité réservoir (L)</span>
-              <input class="form-input" type="number" id="cfg-cap" value="500" style="width:90px;padding:5px 8px;text-align:right;font-size:13px">
-            </div>
-            <div class="sep-row">
-              <span class="sep-lbl">Alerte niveau bas (L)</span>
-              <input class="form-input" type="number" id="cfg-low" value="50" style="width:90px;padding:5px 8px;text-align:right;font-size:13px">
-            </div>
-            <div class="sep-row">
-              <span class="sep-lbl">Surconsommation (L/h)</span>
-              <input class="form-input" type="number" id="cfg-over" value="30" style="width:90px;padding:5px 8px;text-align:right;font-size:13px">
-            </div>
-            <div class="sep-row">
-              <span class="sep-lbl">Tolérance fuite (%)</span>
-              <input class="form-input" type="number" id="cfg-leak" value="5" style="width:90px;padding:5px 8px;text-align:right;font-size:13px">
-            </div>
+            <div class="sep-row"><span class="sep-lbl">Capacité réservoir (L)</span><input class="form-input" type="number" id="cfg-cap" value="500" style="width:90px;padding:5px 8px;text-align:right;font-size:13px"></div>
+            <div class="sep-row"><span class="sep-lbl">Alerte niveau bas (L)</span><input class="form-input" type="number" id="cfg-low" value="50" style="width:90px;padding:5px 8px;text-align:right;font-size:13px"></div>
+            <div class="sep-row"><span class="sep-lbl">Surconsommation (L/h)</span><input class="form-input" type="number" id="cfg-over" value="30" style="width:90px;padding:5px 8px;text-align:right;font-size:13px"></div>
+            <div class="sep-row"><span class="sep-lbl">Tolérance fuite (%)</span><input class="form-input" type="number" id="cfg-leak" value="5" style="width:90px;padding:5px 8px;text-align:right;font-size:13px"></div>
             <button class="filter-btn" style="width:100%;margin-top:14px;padding:9px" onclick="saveConfig()">Enregistrer la configuration</button>
           </div>
         </div>
-
       </div>
     </div>
 
-    <!-- ALERT HISTORY -->
     <div class="panel" style="margin-bottom:20px">
       <div class="panel-head">
         <div>
@@ -518,7 +326,6 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
         </table>
       </div>
     </div>
-
   </div>
 </div>
 
@@ -526,7 +333,9 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
 <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
 <script>
-/* ── FIREBASE CONFIG ── */
+/* ════════════════════════════════════════
+   FIREBASE CONFIG
+════════════════════════════════════════ */
 const FIREBASE_CONFIG = {
   apiKey: "AIzaSyBNWnsRc61UwF4uHdyVD7Iug5pY5Ys-8Lg",
   authDomain: "fuel-bd00b.firebaseapp.com",
@@ -537,287 +346,430 @@ const FIREBASE_CONFIG = {
   appId: "1:115075905547:web:633de8440c2da048faaf0e"
 };
 
-/* ── STATE ── */
-let fbApp=null, db=null;
-let motorId=null;
-let unsubs=[];
-let cfg={capacity:500,low:50,over:30,leak:5};
-let history60=[];
-let tickerBars=[];
-let chart24=null, chartPeriod=null;
-let dailyCache={};
-let alertHistory=[];
-let activeBannerAlerts={};
+/* ════════════════════════════════════════
+   ÉTAT GLOBAL
+════════════════════════════════════════ */
+let fbApp = null, db = null;
+let motorId = null;
+let unsubs = [];
+let cfg = { capacity: 500, low: 50, over: 30, leak: 5 };
+let history60 = [];
+let tickerBars = [];
+let chart24 = null, chartPeriod = null;
+let alertHistory = [];
+let activeBannerAlerts = {};
 
-/* ── UTILS ── */
-function hashSecret(s){let h=0;for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);h=((h<<5)-h)+c;h|=0;}return Math.abs(h).toString(36)}
-function now(){return new Date().toLocaleString('fr-FR',{day:'2-digit',month:'2-digit',year:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit'})}
-function todayKey(){return new Date().toISOString().split('T')[0]}
+/*
+  ── DÉTECTION VERSEMENT / CONSOMMATION ──
 
-/* ── LOGIN ── */
-function initFb(){
-  if(fbApp) return;
-  const configured = FIREBASE_CONFIG.apiKey && !FIREBASE_CONFIG.apiKey.startsWith('VOTRE');
-  if(!configured) return;
-  try{ fbApp=firebase.initializeApp(FIREBASE_CONFIG); db=firebase.database(); }catch(e){}
+  Principe : on ne valide un événement que lorsque l'écart accumulé
+  depuis la dernière valeur STABLE atteint le seuil.
+
+  stableLiters   : dernière valeur stable (référence)
+  pendingDiff    : écart accumulé non encore validé
+                   > 0 → tendance hausse (versement potentiel)
+                   < 0 → tendance baisse (consommation potentielle)
+
+  Dès que |pendingDiff| atteint le seuil → on valide et on remet
+  stableLiters à la valeur courante.
+
+  SEUIL_VERSEMENT = 1.0 L  → il faut accumuler +1 L avant de valider un versement
+  SEUIL_CONSO     = 0.2 L  → il faut accumuler -0.2 L avant de valider une consommation
+
+  Exemple consommation :
+    stableLiters = 6.0, seuil = 0.2
+    lecture 5.95 → pendingDiff = -0.05 → ignoré
+    lecture 5.85 → pendingDiff = -0.15 → ignoré
+    lecture 5.75 → pendingDiff = -0.25 → ✅ consommation 0.25 L, stableLiters = 5.75
+
+  Exemple versement :
+    stableLiters = 5.0, seuil = 1.0
+    lecture 5.3  → pendingDiff = +0.3 → ignoré
+    lecture 5.7  → pendingDiff = +0.7 → ignoré
+    lecture 6.1  → pendingDiff = +1.1 → ✅ versement 1.1 L, stableLiters = 6.1
+*/
+let stableLiters  = null;   // dernière valeur stable validée
+let pendingDiff   = 0;      // écart accumulé depuis stableLiters
+let dailyCache    = {};
+const SEUIL_VERSEMENT = 0.25;  // L
+const SEUIL_CONSO     = 0.25;  // L
+
+/* ════════════════════════════════════════
+   UTILITAIRES
+════════════════════════════════════════ */
+function now() {
+  return new Date().toLocaleString('fr-FR', {
+    day:'2-digit', month:'2-digit', year:'2-digit',
+    hour:'2-digit', minute:'2-digit', second:'2-digit'
+  });
+}
+function todayKey() {
+  return new Date().toISOString().split('T')[0];
+}
+function ensureDay(k) {
+  if (!dailyCache[k]) dailyCache[k] = { poured: 0, consumed: 0 };
 }
 
-async function doLogin(){
-  const id=document.getElementById('inp-motorid').value.trim();
-  const key=document.getElementById('inp-secretkey').value.trim();
-  const err=document.getElementById('login-error');
-  const btn=document.getElementById('login-btn');
-  err.style.display='none';
-  
-  if(!id||!key){
-    err.style.display='block';
-    err.textContent='Veuillez remplir les deux champs.';
+/* ════════════════════════════════════════
+   DÉTECTION VERSEMENT / CONSOMMATION
+   Appelée à chaque mise à jour du volume
+════════════════════════════════════════ */
+function detectPouredConsumed(newLiters) {
+
+  // Premier appel : initialiser la référence stable, rien à compter
+  if (stableLiters === null) {
+    stableLiters = newLiters;
+    pendingDiff  = 0;
     return;
   }
-  
-  btn.textContent='Connexion...';
-  btn.disabled=true;
-  
-  // Pour le test, on accepte directement PAC-MOTEUR-001 avec test123
-  if(id === "PAC-MOTEUR-001" && key === "test123"){
-    motorId = id;
-    sessionStorage.setItem('mid', id);
-    initFb();
-    openDashboard();
-    btn.textContent='Se connecter';
-    btn.disabled=false;
+
+  const step = newLiters - stableLiters;  // variation depuis la dernière valeur stable
+
+  // Si la tendance change de signe (ex: on montait, maintenant on descend)
+  // → on remet le compteur à zéro depuis la valeur courante
+  if ((pendingDiff > 0 && step < 0) || (pendingDiff < 0 && step > 0)) {
+    stableLiters = newLiters;
+    pendingDiff  = 0;
     return;
   }
-  
-  err.style.display='block';
-  err.textContent='Identifiant ou clé secrète incorrects.';
-  btn.textContent='Se connecter';
-  btn.disabled=false;
+
+  pendingDiff = step;   // écart accumulé depuis stableLiters
+
+  const k = todayKey();
+  ensureDay(k);
+
+  if (pendingDiff >= SEUIL_VERSEMENT) {
+    // ✅ Versement validé
+    dailyCache[k].poured += pendingDiff;
+    console.log(`[VERSEMENT] +${pendingDiff.toFixed(2)} L → total jour: ${dailyCache[k].poured.toFixed(2)} L`);
+    stableLiters = newLiters;
+    pendingDiff  = 0;
+
+  } else if (pendingDiff <= -SEUIL_CONSO) {
+    // ✅ Consommation validée
+    dailyCache[k].consumed += Math.abs(pendingDiff);
+    console.log(`[CONSO] +${Math.abs(pendingDiff).toFixed(2)} L → total jour: ${dailyCache[k].consumed.toFixed(2)} L`);
+    stableLiters = newLiters;
+    pendingDiff  = 0;
+  }
+  // Sinon : écart encore trop petit → on attend la prochaine lecture
 }
 
-function doLogout(){
-  unsubs.forEach(f=>f());unsubs=[];motorId=null;
-  sessionStorage.clear();alertHistory=[];activeBannerAlerts={};
+/* ════════════════════════════════════════
+   LOGIN
+════════════════════════════════════════ */
+function initFb() {
+  if (fbApp) return;
+  try { fbApp = firebase.initializeApp(FIREBASE_CONFIG); db = firebase.database(); } catch(e) {}
+}
+
+async function doLogin() {
+  const id  = document.getElementById('inp-motorid').value.trim();
+  const key = document.getElementById('inp-secretkey').value.trim();
+  const err = document.getElementById('login-error');
+  const btn = document.getElementById('login-btn');
+  err.style.display = 'none';
+
+  if (!id || !key) {
+    err.style.display = 'block';
+    err.textContent = 'Veuillez remplir les deux champs.';
+    return;
+  }
+
+  btn.textContent = 'Connexion...';
+  btn.disabled = true;
+
+  motorId = id;
+  sessionStorage.setItem('mid', id);
+  initFb();
+  openDashboard();
+
+  btn.textContent = 'Se connecter';
+  btn.disabled = false;
+}
+
+function doLogout() {
+  unsubs.forEach(f => f()); unsubs = [];
+  motorId = null; stableLiters = null; pendingDiff = 0; dailyCache = {};
+  alertHistory = []; activeBannerAlerts = {};
+  sessionStorage.clear();
   document.getElementById('screen-dashboard').classList.remove('active');
   document.getElementById('screen-login').classList.add('active');
-  document.getElementById('inp-motorid').value='';
-  document.getElementById('inp-secretkey').value='';
+  document.getElementById('inp-motorid').value = '';
+  document.getElementById('inp-secretkey').value = '';
 }
 
-/* ── DASHBOARD ── */
-function openDashboard(){
+/* ════════════════════════════════════════
+   OUVERTURE DASHBOARD
+════════════════════════════════════════ */
+function openDashboard() {
   document.getElementById('screen-login').classList.remove('active');
   document.getElementById('screen-dashboard').classList.add('active');
-  document.getElementById('display-motor-id').textContent=motorId;
+  document.getElementById('display-motor-id').textContent = motorId;
 
-  const today=new Date(), week=new Date(today);
-  week.setDate(today.getDate()-7);
-  document.getElementById('date-from').value=week.toISOString().split('T')[0];
-  document.getElementById('date-to').value=today.toISOString().split('T')[0];
+  const today = new Date(), week = new Date(today);
+  week.setDate(today.getDate() - 7);
+  document.getElementById('date-from').value = week.toISOString().split('T')[0];
+  document.getElementById('date-to').value   = today.toISOString().split('T')[0];
 
   initTicker();
   initCharts();
   applyCfgUI();
 
-  if(db) startFbListeners();
-  else startDemo();
+  if (db) startFbListeners();
+  else    startDemo();
 }
 
-/* ── FIREBASE ── */
-function setFbStatus(s){
-  const dot=document.getElementById('fb-dot');
-  const lbl=document.getElementById('fb-label');
-  dot.className='fb-dot '+s;
-  lbl.textContent={connected:'Firebase connecté',connecting:'Connexion...',error:'Hors ligne'}[s]||s;
+/* ════════════════════════════════════════
+   FIREBASE LISTENERS
+════════════════════════════════════════ */
+function setFbStatus(s) {
+  const dot = document.getElementById('fb-dot');
+  const lbl = document.getElementById('fb-label');
+  dot.className = 'fb-dot ' + s;
+  lbl.textContent = { connected:'Firebase connecté', connecting:'Connexion...', error:'Hors ligne' }[s] || s;
 }
 
-function startFbListeners(){
+function startFbListeners() {
   setFbStatus('connecting');
-  const base='motors/'+motorId;
-  const refs=[];
+  const ref = db.ref('motors/' + motorId);
 
-  const sr=db.ref(base+'/status');
-  sr.on('value',s=>{const d=s.val()||{};updateStatus(d.running!==false);setFbStatus('connected');});
-  refs.push(sr);
+  ref.on('value', snapshot => {
+    const d = snapshot.val();
+    if (!d) return;
 
-  const senr=db.ref(base+'/sensors');
-  senr.on('value',s=>{const d=s.val()||{};updateSensors(d);});
-  refs.push(senr);
+    setFbStatus('connected');
 
-  const dr=db.ref(base+'/daily');
-  dr.on('value',s=>{dailyCache=s.val()||{};updateKpiToday();applyFilter();});
-  refs.push(dr);
+    // Statut moteur
+    updateStatus(d.motor_running === true);
 
-  const cr=db.ref(base+'/config');
-  cr.on('value',s=>{const d=s.val();if(d){cfg={capacity:d.capacity||500,low:d.low||50,over:d.over||30,leak:d.leak||5};applyCfgUI();}});
-  refs.push(cr);
+    // Volume actuel → détection versement / consommation
+    const liters = parseFloat(d.tank_liters) || 0;
+    detectPouredConsumed(liters);
 
-  refs.forEach(r=>unsubs.push(()=>r.off()));
+    // Mise à jour affichage capteurs
+    updateSensors({
+      flow_rate:   d.flow_rate   || 0,
+      tank_level:  d.tank_level  || 0,
+      tank_liters: liters,
+    });
+
+    // Rafraîchir KPI et graphique période
+    updateKpiToday();
+    applyFilter();
+  });
+
+  unsubs.push(() => ref.off());
 }
 
-/* ── SENSORS UPDATE ── */
-function updateStatus(running){
-  const dot=document.getElementById('status-dot');
-  const lbl=document.getElementById('status-label');
-  dot.className='status-dot '+(running?'on':'off');
-  lbl.textContent=running?'Moteur en marche':'Moteur arrêté';
+/* ════════════════════════════════════════
+   MISE À JOUR AFFICHAGE
+════════════════════════════════════════ */
+function updateStatus(running) {
+  const dot = document.getElementById('status-dot');
+  const lbl = document.getElementById('status-label');
+  dot.className = 'status-dot ' + (running ? 'on' : 'off');
+  lbl.textContent = running ? 'Moteur en marche' : 'Moteur arrêté';
 }
 
-function updateSensors(d){
-  const flow=parseFloat(d.flow_rate)||0;
-  const pct=parseFloat(d.tank_level)||0;
-  const liters=parseFloat(d.tank_liters)||0;
+function updateSensors(d) {
+  const flow   = parseFloat(d.flow_rate)   || 0;
+  const pct    = parseFloat(d.tank_level)  || 0;
+  const liters = parseFloat(d.tank_liters) || 0;
 
-  document.getElementById('live-value').textContent=flow.toFixed(2);
-  document.getElementById('kpi-flow').textContent=flow.toFixed(1);
-  document.getElementById('kpi-flow-sub').textContent=flow>0?'Moteur en fonctionnement':'Moteur arrêté ou débit nul';
+  document.getElementById('live-value').textContent  = flow.toFixed(2);
+  document.getElementById('kpi-flow').textContent    = flow.toFixed(1);
+  document.getElementById('kpi-flow-sub').textContent = flow > 0 ? 'Moteur en fonctionnement' : 'Moteur arrêté ou débit nul';
 
   history60.push(flow);
-  if(history60.length>60) history60.shift();
+  if (history60.length > 60) history60.shift();
   renderTicker();
-  if(chart24) updateChart24(history60);
+  if (chart24) updateChart24(history60);
 
-  updateTank(pct,liters);
-  document.getElementById('kpi-remaining').textContent=liters.toFixed(0);
-  document.getElementById('kpi-remaining-pct').textContent=pct.toFixed(0)+'% du réservoir';
+  updateTank(pct, liters);
+  document.getElementById('kpi-remaining').textContent    = liters.toFixed(0);
+  document.getElementById('kpi-remaining-pct').textContent = pct.toFixed(0) + '% du réservoir';
 
-  const aut=flow>0.1?(liters/flow).toFixed(1):'—';
-  document.getElementById('kpi-autonomy').textContent=aut==='—'?'—':aut;
-  document.getElementById('sep-autonomy').textContent=aut==='—'?'—':aut+' h';
-  document.getElementById('sep-avg').textContent=flow.toFixed(1)+' L/h';
+  const aut = flow > 0.1 ? (liters / flow).toFixed(1) : '—';
+  document.getElementById('kpi-autonomy').textContent  = aut === '—' ? '—' : aut;
+  document.getElementById('sep-autonomy').textContent  = aut === '—' ? '— h' : aut + ' h';
+  document.getElementById('sep-avg').textContent       = flow.toFixed(1) + ' L/h';
 
-  if(flow>0.1){
-    const hoursLeft=liters/flow;
-    const rd=new Date(Date.now()+hoursLeft*3600000);
-    document.getElementById('sep-refuel').textContent=rd.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+  if (flow > 0.1) {
+    const rd = new Date(Date.now() + (liters / flow) * 3600000);
+    document.getElementById('sep-refuel').textContent = rd.toLocaleDateString('fr-FR', {
+      weekday:'short', day:'numeric', month:'short', hour:'2-digit', minute:'2-digit'
+    });
   }
 
-  document.getElementById('live-spinner').style.display='none';
-  runAlertChecks(flow,liters,pct);
+  document.getElementById('live-spinner').style.display = 'none';
+  runAlertChecks(flow, liters, pct);
 }
 
-/* ── TANK ── */
-function updateTank(pct,liters){
-  const liq=document.getElementById('tank-liquid');
-  liq.style.height=Math.min(100,Math.max(0,pct))+'%';
-  liq.className='tank-liquid'+(pct<20?' crit':pct<40?' warn':'');
-  document.getElementById('tank-pct').textContent=pct.toFixed(0)+'%';
-  document.getElementById('tank-liters').textContent=liters.toFixed(0)+' L restants';
-  document.getElementById('tank-cap').textContent='sur '+cfg.capacity+' L capacité';
-  const rem=document.getElementById('kpi-remaining');
-  rem.style.color=pct<20?'var(--red)':pct<40?'var(--amber)':'var(--text)';
+function updateTank(pct, liters) {
+  const liq = document.getElementById('tank-liquid');
+  liq.style.height = Math.min(100, Math.max(0, pct)) + '%';
+  liq.className = 'tank-liquid' + (pct < 20 ? ' crit' : pct < 40 ? ' warn' : '');
+  document.getElementById('tank-pct').textContent    = pct.toFixed(0) + '%';
+  document.getElementById('tank-liters').textContent = liters.toFixed(0) + ' L restants';
+  document.getElementById('tank-cap').textContent    = 'sur ' + cfg.capacity + ' L capacité';
+  const rem = document.getElementById('kpi-remaining');
+  rem.style.color = pct < 20 ? 'var(--red)' : pct < 40 ? 'var(--amber)' : 'var(--text)';
 }
 
-/* ── TODAY KPI ── */
-function updateKpiToday(){
-  const tk=todayKey();
-  const today=dailyCache[tk]||{};
-  document.getElementById('kpi-today').textContent=(today.consumed||0).toFixed(0);
-  document.getElementById('kpi-today-sub').textContent="Aujourd'hui — "+new Date().toLocaleDateString('fr-FR',{day:'numeric',month:'long'});
+/* ════════════════════════════════════════
+   KPI AUJOURD'HUI
+════════════════════════════════════════ */
+function updateKpiToday() {
+  const k     = todayKey();
+  ensureDay(k);
+  const today = dailyCache[k];
+  document.getElementById('kpi-today').textContent    = today.consumed.toFixed(1);
+  document.getElementById('kpi-today-sub').textContent = "Aujourd'hui — " +
+    new Date().toLocaleDateString('fr-FR', { day:'numeric', month:'long' });
 }
 
-/* ── ALERTS ── */
-const ALERT_TYPES={
-  LOW_CRITICAL:{label:'Critique',sev:'critical',title:'Niveau de gasoil critique'},
-  LOW_WARNING:{label:'Attention',sev:'warning',title:'Niveau de gasoil bas'},
-  OVER_CRITICAL:{label:'Critique',sev:'critical',title:'Surconsommation détectée'},
-  OVER_WARNING:{label:'Attention',sev:'warning',title:'Consommation élevée'},
-  LEAK:{label:'Critique',sev:'critical',title:'Fuite de gasoil possible'},
+/* ════════════════════════════════════════
+   FILTRE PÉRIODE
+   Calcule la somme versé et consommé sur
+   l'intervalle de dates sélectionné
+════════════════════════════════════════ */
+function applyFilter() {
+  const from = document.getElementById('date-from').value;
+  const to   = document.getElementById('date-to').value;
+  if (!from || !to) return;
+
+  let totalPoured = 0, totalConsumed = 0;
+  const labels = [], pd = [], cd = [];
+
+  const start = new Date(from);
+  const end   = new Date(to);
+
+  for (let d = new Date(start); d <= end; d.setDate(d.getDate() + 1)) {
+    const k   = d.toISOString().split('T')[0];
+    const day = dailyCache[k] || { poured: 0, consumed: 0 };
+
+    totalPoured   += day.poured   || 0;
+    totalConsumed += day.consumed || 0;
+
+    labels.push(k.slice(5));
+    pd.push(day.poured   || 0);
+    cd.push(day.consumed || 0);
+  }
+
+  const rem   = parseFloat(document.getElementById('kpi-remaining').textContent) || 0;
+  const delta = Math.abs(totalPoured - totalConsumed - rem);
+
+  document.getElementById('p-poured').textContent    = totalPoured.toFixed(1)   + ' L';
+  document.getElementById('p-consumed').textContent  = totalConsumed.toFixed(1) + ' L';
+  document.getElementById('p-remaining').textContent = rem.toFixed(1)            + ' L';
+  document.getElementById('p-delta').textContent     = delta.toFixed(1)          + ' L';
+  document.getElementById('kpi-poured').textContent  = totalPoured.toFixed(1);
+
+  checkLeakAlert(totalPoured, totalConsumed, rem);
+
+  if (chartPeriod) {
+    chartPeriod.data.labels          = labels;
+    chartPeriod.data.datasets[0].data = pd;
+    chartPeriod.data.datasets[1].data = cd;
+    chartPeriod.update('none');
+  }
+}
+
+/* ════════════════════════════════════════
+   ALERTES
+════════════════════════════════════════ */
+const ALERT_TYPES = {
+  LOW_CRITICAL: { label:'Critique', sev:'critical', title:'Niveau de gasoil critique' },
+  LOW_WARNING:  { label:'Attention', sev:'warning',  title:'Niveau de gasoil bas' },
+  OVER_CRITICAL:{ label:'Critique', sev:'critical', title:'Surconsommation détectée' },
+  OVER_WARNING: { label:'Attention', sev:'warning',  title:'Consommation élevée' },
+  LEAK:         { label:'Critique', sev:'critical', title:'Fuite de gasoil possible' },
 };
 
-function runAlertChecks(flow,liters,pct){
-  const ts=now();
-
-  if(liters<cfg.low){
-    triggerAlert('LOW_CRITICAL',ts,
-      `Le réservoir ne contient plus que ${liters.toFixed(0)} L (${pct.toFixed(0)}%). Le seuil critique est fixé à ${cfg.low} L. Un ravitaillement immédiat est nécessaire pour éviter une panne sèche qui pourrait endommager le moteur.`);
+function runAlertChecks(flow, liters, pct) {
+  const ts = now();
+  if (liters < cfg.low) {
+    triggerAlert('LOW_CRITICAL', ts,
+      `Le réservoir ne contient plus que ${liters.toFixed(0)} L (${pct.toFixed(0)}%). Seuil critique : ${cfg.low} L. Ravitaillement immédiat nécessaire.`);
   } else {
     resolveAlert('LOW_CRITICAL');
-    if(liters<cfg.low*2){
-      triggerAlert('LOW_WARNING',ts,
-        `Le réservoir est à ${pct.toFixed(0)}% (${liters.toFixed(0)} L restants). Le niveau approche du seuil d'alerte de ${cfg.low} L. Planifiez un ravitaillement prochainement.`);
+    if (liters < cfg.low * 2) {
+      triggerAlert('LOW_WARNING', ts,
+        `Le réservoir est à ${pct.toFixed(0)}% (${liters.toFixed(0)} L). Seuil d'alerte : ${cfg.low} L. Planifiez un ravitaillement.`);
     } else {
       resolveAlert('LOW_WARNING');
     }
   }
-
-  if(flow>cfg.over){
-    triggerAlert('OVER_CRITICAL',ts,
-      `La consommation instantanée est de ${flow.toFixed(1)} L/h, ce qui dépasse le seuil configuré de ${cfg.over} L/h. Cela peut indiquer une surcharge du moteur, un dysfonctionnement mécanique ou une injection défectueuse. Vérifiez l'état du moteur immédiatement.`);
+  if (flow > cfg.over) {
+    triggerAlert('OVER_CRITICAL', ts,
+      `Consommation instantanée : ${flow.toFixed(1)} L/h dépasse le seuil de ${cfg.over} L/h. Vérifiez l'état du moteur.`);
   } else {
     resolveAlert('OVER_CRITICAL');
-    if(flow>cfg.over*0.8){
-      triggerAlert('OVER_WARNING',ts,
-        `La consommation est à ${flow.toFixed(1)} L/h, proche du seuil de ${cfg.over} L/h. Surveillez l'évolution. Une charge trop élevée ou un problème de filtre peut en être la cause.`);
+    if (flow > cfg.over * 0.8) {
+      triggerAlert('OVER_WARNING', ts,
+        `Consommation à ${flow.toFixed(1)} L/h, proche du seuil de ${cfg.over} L/h.`);
     } else {
       resolveAlert('OVER_WARNING');
     }
   }
 }
 
-function checkLeakAlert(poured,consumed,remaining){
-  const expected=poured-consumed;
-  const delta=expected-remaining;
-  const tol=cfg.capacity*(cfg.leak/100);
-  const ts=now();
-  if(delta>tol&&poured>10){
-    triggerAlert('LEAK',ts,
-      `Fuite possible détectée. Sur la période analysée : ${poured.toFixed(0)} L versés, ${consumed.toFixed(0)} L consommés par le moteur, mais seulement ${remaining.toFixed(0)} L restants dans le réservoir. L'écart inexpliqué est de ${delta.toFixed(0)} L, ce qui dépasse la tolérance configurée de ${tol.toFixed(0)} L (${cfg.leak}%). Inspectez les conduites et les connexions du circuit de gasoil.`);
+function checkLeakAlert(poured, consumed, remaining) {
+  const delta = poured - consumed - remaining;
+  const tol   = cfg.capacity * (cfg.leak / 100);
+  if (delta > tol && poured > 10) {
+    triggerAlert('LEAK', now(),
+      `Fuite possible : ${poured.toFixed(0)} L versés, ${consumed.toFixed(0)} L consommés, ${remaining.toFixed(0)} L restants. Écart inexpliqué : ${delta.toFixed(0)} L (tolérance : ${tol.toFixed(0)} L).`);
   } else {
     resolveAlert('LEAK');
   }
 }
 
-function triggerAlert(id,ts,msg){
-  if(activeBannerAlerts[id]) return;
-  activeBannerAlerts[id]=true;
-
-  const type=ALERT_TYPES[id];
-  addAlertHistory(id,ts,type,msg,'active');
-  showBanner(id,type,ts,msg);
+function triggerAlert(id, ts, msg) {
+  if (activeBannerAlerts[id]) return;
+  activeBannerAlerts[id] = true;
+  const type = ALERT_TYPES[id];
+  addAlertHistory(id, ts, type, msg, 'active');
+  showBanner(id, type, ts, msg);
 }
 
-function resolveAlert(id){
-  if(!activeBannerAlerts[id]) return;
+function resolveAlert(id) {
+  if (!activeBannerAlerts[id]) return;
   delete activeBannerAlerts[id];
   removeBanner(id);
-  const row=document.querySelector(`[data-ahid="${id}"]`);
-  if(row){
-    row.querySelector('.ah-status').innerHTML='<span class="resolved-badge">Résolue</span>';
-  }
+  const row = document.querySelector(`[data-ahid="${id}"]`);
+  if (row) row.querySelector('.ah-status').innerHTML = '<span class="resolved-badge">Résolue</span>';
 }
 
-function addAlertHistory(id,ts,type,msg,status){
-  const existing=document.querySelector(`[data-ahid="${id}"]`);
-  if(existing) return;
-
-  alertHistory.push({id,ts,type,msg,status});
-  const tbody=document.getElementById('alert-history-tbody');
-
-  const emptyRow=tbody.querySelector('.hist-empty');
-  if(emptyRow) tbody.innerHTML='';
-
-  const sev=`<span class="sev-badge sev-${type.sev}">${type.label}</span>`;
-  const stat=status==='active'?'<span class="active-badge">Active</span>':'<span class="resolved-badge">Résolue</span>';
-  const tr=document.createElement('tr');
-  tr.setAttribute('data-ahid',id);
-  tr.innerHTML=`
+function addAlertHistory(id, ts, type, msg, status) {
+  if (document.querySelector(`[data-ahid="${id}"]`)) return;
+  alertHistory.push({ id, ts, type, msg, status });
+  const tbody = document.getElementById('alert-history-tbody');
+  const empty = tbody.querySelector('.hist-empty');
+  if (empty) tbody.innerHTML = '';
+  const sev  = `<span class="sev-badge sev-${type.sev}">${type.label}</span>`;
+  const stat = status === 'active'
+    ? '<span class="active-badge">Active</span>'
+    : '<span class="resolved-badge">Résolue</span>';
+  const tr = document.createElement('tr');
+  tr.setAttribute('data-ahid', id);
+  tr.innerHTML = `
     <td style="font-size:12px;color:var(--text2);white-space:nowrap">${ts}</td>
     <td>${sev}</td>
     <td style="font-weight:500;font-size:13px">${type.title}</td>
     <td style="font-size:13px;color:var(--text2);line-height:1.5">${msg}</td>
-    <td class="ah-status">${stat}</td>
-  `;
+    <td class="ah-status">${stat}</td>`;
   tbody.prepend(tr);
 }
 
-function showBanner(id,type,ts,msg){
-  const bar=document.getElementById('alerts-banner');
-  bar.style.display='block';
-  const div=document.createElement('div');
-  div.className='alert-row alert-'+type.sev;
-  div.setAttribute('data-bid',id);
-  div.innerHTML=`
+function showBanner(id, type, ts, msg) {
+  const bar = document.getElementById('alerts-banner');
+  bar.style.display = 'block';
+  const div = document.createElement('div');
+  div.className = 'alert-row alert-' + type.sev;
+  div.setAttribute('data-bid', id);
+  div.innerHTML = `
     <div style="flex:1">
       <div style="display:flex;align-items:center;gap:8px;margin-bottom:3px">
         <span class="alert-label">${type.title}</span>
@@ -825,184 +777,180 @@ function showBanner(id,type,ts,msg){
       </div>
       <div class="alert-msg">${msg}</div>
     </div>
-    <button class="alert-dismiss" onclick="dismissBanner('${id}')">×</button>
-  `;
+    <button class="alert-dismiss" onclick="dismissBanner('${id}')">×</button>`;
   bar.appendChild(div);
 }
 
-function removeBanner(id){
-  const el=document.querySelector(`[data-bid="${id}"]`);
-  if(el) el.remove();
-  const bar=document.getElementById('alerts-banner');
-  if(!bar.children.length) bar.style.display='none';
+function removeBanner(id) {
+  const el = document.querySelector(`[data-bid="${id}"]`);
+  if (el) el.remove();
+  const bar = document.getElementById('alerts-banner');
+  if (!bar.children.length) bar.style.display = 'none';
 }
 
-function dismissBanner(id){
-  removeBanner(id);
-  delete activeBannerAlerts[id];
+function dismissBanner(id) { removeBanner(id); delete activeBannerAlerts[id]; }
+
+function clearAlertHistory() {
+  alertHistory = []; activeBannerAlerts = {};
+  document.getElementById('alert-history-tbody').innerHTML =
+    '<tr><td colspan="5" class="hist-empty">Aucune alerte enregistrée</td></tr>';
+  document.getElementById('alerts-banner').innerHTML = '';
+  document.getElementById('alerts-banner').style.display = 'none';
 }
 
-function clearAlertHistory(){
-  alertHistory=[];activeBannerAlerts={};
-  document.getElementById('alert-history-tbody').innerHTML='<tr><td colspan="5" class="hist-empty">Aucune alerte enregistrée</td></tr>';
-  document.getElementById('alerts-banner').innerHTML='';
-  document.getElementById('alerts-banner').style.display='none';
+/* ════════════════════════════════════════
+   CONFIG
+════════════════════════════════════════ */
+function applyCfgUI() {
+  document.getElementById('cfg-cap').value  = cfg.capacity;
+  document.getElementById('cfg-low').value  = cfg.low;
+  document.getElementById('cfg-over').value = cfg.over;
+  document.getElementById('cfg-leak').value = cfg.leak;
+  document.getElementById('sep-threshold').textContent = cfg.low + ' L';
 }
 
-/* ── FILTER ── */
-function applyFilter(){
-  const from=document.getElementById('date-from').value;
-  const to=document.getElementById('date-to').value;
-  if(!from||!to) return;
-  let poured=0,consumed=0;
-  const labels=[],pd=[],cd=[];
-  const s=new Date(from),e=new Date(to);
-  for(let d=new Date(s);d<=e;d.setDate(d.getDate()+1)){
-    const k=d.toISOString().split('T')[0];
-    const day=dailyCache[k]||{poured:0,consumed:0};
-    poured+=day.poured||0; consumed+=day.consumed||0;
-    labels.push(k.slice(5));
-    pd.push(day.poured||0); cd.push(day.consumed||0);
-  }
-  const rem=parseFloat(document.getElementById('kpi-remaining').textContent)||0;
-  const delta=Math.abs(poured-consumed-rem);
-  document.getElementById('p-poured').textContent=poured.toFixed(0)+' L';
-  document.getElementById('p-consumed').textContent=consumed.toFixed(0)+' L';
-  document.getElementById('p-remaining').textContent=rem.toFixed(0)+' L';
-  document.getElementById('p-delta').textContent=delta.toFixed(0)+' L';
-  document.getElementById('kpi-poured').textContent=poured.toFixed(0);
-
-  checkLeakAlert(poured,consumed,rem);
-
-  if(chartPeriod){
-    chartPeriod.data.labels=labels;
-    chartPeriod.data.datasets[0].data=pd;
-    chartPeriod.data.datasets[1].data=cd;
-    chartPeriod.update('none');
-  }
-}
-
-/* ── CONFIG ── */
-function applyCfgUI(){
-  document.getElementById('cfg-cap').value=cfg.capacity;
-  document.getElementById('cfg-low').value=cfg.low;
-  document.getElementById('cfg-over').value=cfg.over;
-  document.getElementById('cfg-leak').value=cfg.leak;
-  document.getElementById('sep-threshold').textContent=cfg.low+' L';
-}
-
-function saveConfig(){
-  cfg={
-    capacity:parseFloat(document.getElementById('cfg-cap').value)||500,
-    low:parseFloat(document.getElementById('cfg-low').value)||50,
-    over:parseFloat(document.getElementById('cfg-over').value)||30,
-    leak:parseFloat(document.getElementById('cfg-leak').value)||5
+function saveConfig() {
+  cfg = {
+    capacity: parseFloat(document.getElementById('cfg-cap').value)  || 500,
+    low:      parseFloat(document.getElementById('cfg-low').value)  || 50,
+    over:     parseFloat(document.getElementById('cfg-over').value) || 30,
+    leak:     parseFloat(document.getElementById('cfg-leak').value) || 5,
   };
-  document.getElementById('sep-threshold').textContent=cfg.low+' L';
-  if(db) db.ref('motors/'+motorId+'/config').set(cfg);
-  const ts=now();
-  addAlertHistory('CFG_SAVE_'+Date.now(),ts,{label:'Info',sev:'info',title:'Configuration mise à jour'},
-    `Les seuils d'alerte ont été modifiés. Nouvelle capacité : ${cfg.capacity} L, alerte niveau bas : ${cfg.low} L, surconsommation : ${cfg.over} L/h, tolérance fuite : ${cfg.leak}%.`,'resolved');
+  document.getElementById('sep-threshold').textContent = cfg.low + ' L';
+  if (db) db.ref('motors/' + motorId + '/config').set(cfg);
+  addAlertHistory('CFG_' + Date.now(), now(),
+    { label:'Info', sev:'info', title:'Configuration mise à jour' },
+    `Capacité : ${cfg.capacity} L | Alerte bas : ${cfg.low} L | Surconso : ${cfg.over} L/h | Tolérance fuite : ${cfg.leak}%.`,
+    'resolved');
 }
 
-/* ── CHARTS ── */
-function initCharts(){
-  const c1=document.getElementById('chart-24h').getContext('2d');
-  chart24=new Chart(c1,{
-    type:'line',
-    data:{
-      labels:Array.from({length:60},(_,i)=>i+'s'),
-      datasets:[{label:'L/h',data:Array(60).fill(0),borderColor:'#1a6ef5',backgroundColor:'rgba(26,110,245,0.08)',borderWidth:2,pointRadius:0,tension:0.4,fill:true}]
+/* ════════════════════════════════════════
+   GRAPHIQUES
+════════════════════════════════════════ */
+function initCharts() {
+  const c1 = document.getElementById('chart-24h').getContext('2d');
+  chart24 = new Chart(c1, {
+    type: 'line',
+    data: {
+      labels: Array.from({ length: 60 }, (_, i) => i + 's'),
+      datasets: [{ label:'L/h', data: Array(60).fill(0),
+        borderColor:'#1a6ef5', backgroundColor:'rgba(26,110,245,0.08)',
+        borderWidth:2, pointRadius:0, tension:0.4, fill:true }]
     },
-    options:{
-      responsive:true,maintainAspectRatio:false,
-      plugins:{legend:{display:false}},
+    options: {
+      responsive:true, maintainAspectRatio:false,
+      plugins:{ legend:{ display:false } },
       scales:{
-        x:{display:false},
-        y:{beginAtZero:true,grid:{color:'rgba(0,0,0,0.05)'},ticks:{color:'#5a6478',font:{size:11},callback:v=>v+' L/h'}}
-      },animation:{duration:0}
+        x:{ display:false },
+        y:{ beginAtZero:true, grid:{ color:'rgba(0,0,0,0.05)' },
+            ticks:{ color:'#5a6478', font:{ size:11 }, callback: v => v + ' L/h' } }
+      }, animation:{ duration:0 }
     }
   });
 
-  const c2=document.getElementById('chart-period').getContext('2d');
-  chartPeriod=new Chart(c2,{
-    type:'bar',
-    data:{labels:[],datasets:[
-      {label:'Versé',data:[],backgroundColor:'rgba(26,110,245,0.75)',borderRadius:3},
-      {label:'Consommé',data:[],backgroundColor:'rgba(224,123,0,0.75)',borderRadius:3}
+  const c2 = document.getElementById('chart-period').getContext('2d');
+  chartPeriod = new Chart(c2, {
+    type: 'bar',
+    data: { labels:[], datasets:[
+      { label:'Versé',    data:[], backgroundColor:'rgba(26,110,245,0.75)', borderRadius:3 },
+      { label:'Consommé', data:[], backgroundColor:'rgba(224,123,0,0.75)',  borderRadius:3 }
     ]},
-    options:{
-      responsive:true,maintainAspectRatio:false,
-      plugins:{legend:{display:false}},
+    options: {
+      responsive:true, maintainAspectRatio:false,
+      plugins:{ legend:{
+        display:true,
+        labels:{ color:'#5a6478', font:{ size:11 }, boxWidth:12 }
+      }},
       scales:{
-        x:{ticks:{color:'#5a6478',font:{size:11},maxRotation:45},grid:{color:'rgba(0,0,0,0.04)'}},
-        y:{beginAtZero:true,grid:{color:'rgba(0,0,0,0.04)'},ticks:{color:'#5a6478',font:{size:11},callback:v=>v+'L'}}
+        x:{ ticks:{ color:'#5a6478', font:{ size:11 }, maxRotation:45 }, grid:{ color:'rgba(0,0,0,0.04)' } },
+        y:{ beginAtZero:true, grid:{ color:'rgba(0,0,0,0.04)' },
+            ticks:{ color:'#5a6478', font:{ size:11 }, callback: v => v + ' L' } }
       }
     }
   });
 }
 
-function updateChart24(data){
-  if(!chart24) return;
-  chart24.data.datasets[0].data=[...Array(Math.max(0,60-data.length)).fill(0),...data];
+function updateChart24(data) {
+  if (!chart24) return;
+  chart24.data.datasets[0].data = [...Array(Math.max(0, 60 - data.length)).fill(0), ...data];
   chart24.update('none');
 }
 
-/* ── TICKER ── */
-function initTicker(){
-  const wrap=document.getElementById('ticker');
-  wrap.innerHTML='';tickerBars=[];
-  for(let i=0;i<50;i++){
-    const b=document.createElement('div');
-    b.className='t-bar';b.style.height='3px';
-    wrap.appendChild(b);tickerBars.push(b);
+/* ════════════════════════════════════════
+   TICKER
+════════════════════════════════════════ */
+function initTicker() {
+  const wrap = document.getElementById('ticker');
+  wrap.innerHTML = ''; tickerBars = [];
+  for (let i = 0; i < 50; i++) {
+    const b = document.createElement('div');
+    b.className = 't-bar'; b.style.height = '3px';
+    wrap.appendChild(b); tickerBars.push(b);
   }
 }
-function renderTicker(){
-  const recent=history60.slice(-50);
-  const max=Math.max(...recent,1);
-  recent.forEach((v,i)=>{
-    if(!tickerBars[i]) return;
-    tickerBars[i].style.height=Math.max(3,Math.round((v/max)*32))+'px';
-    tickerBars[i].style.background=v>cfg.over*0.9?'#d32f2f':v>cfg.over*0.7?'#e07b00':'#1a6ef5';
+function renderTicker() {
+  const recent = history60.slice(-50);
+  const max    = Math.max(...recent, 1);
+  recent.forEach((v, i) => {
+    if (!tickerBars[i]) return;
+    tickerBars[i].style.height     = Math.max(3, Math.round((v / max) * 32)) + 'px';
+    tickerBars[i].style.background = v > cfg.over * 0.9 ? '#d32f2f' : v > cfg.over * 0.7 ? '#e07b00' : '#1a6ef5';
   });
 }
 
-/* ── DEMO ── */
-function startDemo(){
+/* ════════════════════════════════════════
+   MODE DÉMO (si Firebase non connecté)
+════════════════════════════════════════ */
+function startDemo() {
   setFbStatus('connected');
   updateStatus(true);
-  const ts=now();
-  addAlertHistory('demo',ts,{label:'Info',sev:'info',title:'Mode démonstration actif'},
-    'Firebase n\'est pas encore configuré. Les données affichées sont simulées à titre de démonstration. Configurez Firebase dans le code source pour connecter votre ESP32 et afficher vos vraies données.','resolved');
+  addAlertHistory('demo', now(),
+    { label:'Info', sev:'info', title:'Mode démonstration actif' },
+    'Firebase non configuré. Données simulées pour la démonstration.', 'resolved');
 
-  let liters=340, flow=11.5, t=0;
-  const demoDaily={};
-  const today=new Date();
-  for(let i=7;i>=0;i--){
-    const d=new Date(today);d.setDate(today.getDate()-i);
-    const k=d.toISOString().split('T')[0];
-    demoDaily[k]={consumed:60+Math.random()*60,poured:i===3?200:i===6?300:0};
+  // Préremplir dailyCache avec historique fictif
+  const today = new Date();
+  for (let i = 7; i >= 0; i--) {
+    const d = new Date(today); d.setDate(today.getDate() - i);
+    const k = d.toISOString().split('T')[0];
+    dailyCache[k] = {
+      poured:   i === 3 ? 200 : i === 6 ? 300 : 0,
+      consumed: 60 + Math.random() * 60
+    };
   }
-  dailyCache=demoDaily;updateKpiToday();applyFilter();
 
-  updateSensors({flow_rate:flow,tank_level:(liters/500)*100,tank_liters:liters});
+  let liters = 340, flow = 11.5, t = 0;
+  stableLiters = liters;
+  pendingDiff  = 0;
 
-  const iv=setInterval(()=>{
-    if(!motorId){clearInterval(iv);return;}
+  updateSensors({ flow_rate: flow, tank_level: (liters / 500) * 100, tank_liters: liters });
+  updateKpiToday();
+  applyFilter();
+
+  const iv = setInterval(() => {
+    if (!motorId) { clearInterval(iv); return; }
     t++;
-    flow=11+Math.sin(t*0.08)*3+(Math.random()-0.5)*1.2;
-    flow=Math.max(0,flow);
-    liters-=flow/3600;
-    const pct=(liters/500)*100;
-    updateSensors({flow_rate:flow,tank_level:pct,tank_liters:liters});
-  },1000);
-  unsubs.push(()=>clearInterval(iv));
+    flow   = Math.max(0, 11 + Math.sin(t * 0.08) * 3 + (Math.random() - 0.5) * 1.2);
+    const prevLiters = liters;
+    liters -= flow / 3600;
+
+    // Simuler un versement toutes les 2 minutes
+    if (t % 120 === 0) liters += 5;
+
+    detectPouredConsumed(liters);
+    updateSensors({ flow_rate: flow, tank_level: (liters / 500) * 100, tank_liters: liters });
+    updateKpiToday();
+    applyFilter();
+  }, 1000);
+
+  unsubs.push(() => clearInterval(iv));
 }
 
-/* ── KEYBOARD ── */
-document.addEventListener('keydown',e=>{
-  if(e.key==='Enter'&&document.getElementById('screen-login').classList.contains('active')) doLogin();
+/* ════════════════════════════════════════
+   CLAVIER
+════════════════════════════════════════ */
+document.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && document.getElementById('screen-login').classList.contains('active')) doLogin();
 });
 </script>
 </body>
